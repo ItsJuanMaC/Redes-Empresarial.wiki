@@ -1,6 +1,6 @@
 # Red Empresarial JAZ.net — Proyecto Final RCD 2026-2 (Equipo 2)
 
-Proyecto final de **Redes y Comunicación de Datos 2026-2**: diseño, montaje, configuración y verificación en Cisco Packet Tracer 9.0.1 de la red empresarial de **JAZ.net**, con X = 2.
+Proyecto final de **Redes y Comunicación de Datos 2026-2**: diseño, montaje, configuración y verificación en Cisco Packet Tracer 9.0.1 de la red empresarial de **JAS.net**, con X = 2.
 
 ![Topología general](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/main/Capturas%20Proyecto/01_Topologia_general.jpg)
 
