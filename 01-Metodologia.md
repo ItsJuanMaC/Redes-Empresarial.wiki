@@ -22,7 +22,7 @@ Antes de montar toda la red se probaron las dos herramientas de Packet Tracer qu
 
 | Tema | Decisión | Justificación |
 | --- | --- | --- |
-| MLSW | Cisco 3650-24PS con fuente AC-POWER-SUPPLY | Lo pide el enunciado; en PT viene apagado sin fuente |
+| MLSW | Cisco 3650-24PS con fuente AC-POWER-SUPPLY | Lo pide el enunciado |
 | VLAN IDs | 20 Guest, 30 Internal, 40 Server/Printer, 99 Native, iguales en ambas sedes | El enunciado deja «ID ##» libre; cada sede es un dominio L2 separado |
 | Miembros | BOG: Guest PC1/PC3, Internal PC2/PC4. MAD: Guest PC5/PC8, Internal PC6/PC7 | Lectura de la figura del enunciado |
 | Bloques IPv6 | EA12 LAN BOG, EC12 DMZ y túnel, ED12 loopbacks, EB22 LAN MAD, ED22 enlace R2_ESP–MLSW | Bloques de la figura con X = 2 |
