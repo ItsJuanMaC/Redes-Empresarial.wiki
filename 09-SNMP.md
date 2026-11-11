@@ -57,6 +57,6 @@ En modo Simulación se dejó solo SNMP en Edit Filters, se ejecutó el GET desde
 
 | GetRequest (PC2 → agente) | GetResponse (agente → PC2) |
 | --- | --- |
-| ![SNMP petición](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/main/Capturas%20Proyecto/36_Simulacion_SNMP_peticion_PC2.jpg) | ![SNMP respuesta](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/main/Capturas%20Proyecto/37_Simulacion_SNMP_respuesta_PC2.jpg) |
+| ![SNMP petición](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/refs/heads/main/Capturas%20Proyecto/36-Simulation.jpg) | ![SNMP respuesta](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/main/Capturas%20Proyecto/37_Simulacion_SNMP_respuesta_PC2.jpg) |
 
 **Conclusión:** SNMPv2c viaja en texto claro, así que la comunidad se puede leer en la PDU. Por eso solo se permite desde la VLAN Internal, y entre sedes solo cruza la INTERNET dentro del túnel cifrado con IPsec. En una red real convendría SNMPv3, que agrega autenticación y cifrado.
