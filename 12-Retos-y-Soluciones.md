@@ -2,14 +2,6 @@
 
 Estos son los problemas que aparecieron durante el montaje y la configuración, clasificados según la capa del modelo TCP/IP en la que ocurrieron.
 
-## Capa de acceso a red
-
-| Problema | Causa | Solución |
-| --- | --- | --- |
-| El WIC-2T no se insertaba | El 2811 estaba encendido | Apagar el router en Physical, insertar el módulo y volver a encender |
-| El 3650 no encendía | Viene sin fuente de poder | Agregar la AC-POWER-SUPPLY |
-| Los puertos seriales no coincidían con el plan | Los WIC quedaron en las ranuras 2 y 3 | Usar S0/2/x y S0/3/x, y confirmar el mapa con `show cdp neighbors` |
-| PT rechazó `interface range` en los seriales | Limitación del IOS de Packet Tracer | Configurar cada interfaz por separado |
 
 ## Capa de Internet
 
