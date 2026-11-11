@@ -107,7 +107,7 @@ ISP_FL aprende las redes EIGRP como O E2, lo que prueba la redistribución:
 
 En R1_BOG, las redes 2001:1200:EB22::/48 de Madrid se aprenden por Tunnel0, y el ping a Madrid responde:
 
-![Rutas OSPFv3 en R1_BOG](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/main/Capturas%20Proyecto/07_R1_BOG_rutas_OSPFv3_ACL_ping_MAD.jpg)
+![Rutas OSPFv3 en R1_BOG](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/refs/heads/main/Capturas%20Proyecto/Imagen%207.jpg)
 
 ## Análisis
 
