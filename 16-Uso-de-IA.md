@@ -4,7 +4,7 @@ El enunciado exige declarar el uso de inteligencia artificial.
 
 ## Herramienta
 
-**Claude** (Anthropic).
+https://chatgpt.com/share/6af3e741-09f0-83e9-8147-9e639efcc51c
 
 ## Para qué se usó
 
