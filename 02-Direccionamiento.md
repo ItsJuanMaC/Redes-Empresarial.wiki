@@ -84,4 +84,4 @@ Solo existe en la VLAN Internal, la DMZ y los equipos de red. Los invitados no t
 
 Los PCs dinámicos (PC1–PC6 y PC8) reciben su IPv6 por DHCPv6. La dirección obtenida se ve con `ipconfig /all`:
 
-![ipconfig /all en PC1](https://raw.githubusercontent.com/ItsJuanMaC/Redes-Empresarial/main/Capturas%20Proyecto/09_PC1_ipconfig_DHCPv6.jpg)
+![ipconfig /all en PC1]("ip")
